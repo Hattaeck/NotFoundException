@@ -7,7 +7,7 @@ public class Book extends Product {
   private int pages;
   private int publishedYear;
 
-  public Book() {
+  public Book () {
     super();
   }
 
